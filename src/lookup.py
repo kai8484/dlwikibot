@@ -100,6 +100,10 @@ async def on_message(message):
     await message.channel.send(f"<{wiki_url}>")  # if message is !wiki send the url
     return
 
+  if message.content.strip() == "!deadbot":
+    await message.channel.send("<https://github.com/deadlock-wiki/deadbot>")
+    return
+
   PATTERN = re.compile(r'\[\[(.*?)\]\]|\{\{(.*?)\}\}')
   
   search_queries = []
